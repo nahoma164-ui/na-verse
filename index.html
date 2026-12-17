@@ -1,227 +1,145 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#09090c">
 <title>N.A VERSE | Enter Your Universe</title>
 <style>
-:root{--bg:#09090c;--panel:#141419;--red:#a90025;--bright:#ff3155;--text:#f5f3f5;--muted:#9999a5}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
-a{color:inherit;text-decoration:none}
-header{position:sticky;top:0;z-index:10;background:#09090cef;backdrop-filter:blur(14px);border-bottom:1px solid #292930}
-.nav{max-width:1150px;margin:auto;padding:17px 22px;display:flex;align-items:center;justify-content:space-between;gap:15px}
-.brand{font-size:23px;font-weight:900;letter-spacing:2px}
-.brand span{color:var(--bright)}
-nav{display:flex;gap:22px}
-nav a{font-size:13px;color:#c9c9d0}
-nav a:hover{color:var(--bright)}
-.hero{min-height:530px;padding:75px 8%;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#09090c 5%,#09090cdd 48%,#09090c55),url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1600') center/cover}
-.hero:after{content:"";position:absolute;width:380px;height:380px;background:#a9002530;filter:blur(100px);right:5%;top:10%}
-.hero-content{position:relative;z-index:1;max-width:650px}
-.eyebrow{color:var(--bright);font-size:12px;font-weight:bold;letter-spacing:4px}
-h1{font-size:clamp(48px,9vw,90px);line-height:.95;margin:20px 0}
-h1 span{color:var(--bright)}
-.hero p{color:#c1c1ca;line-height:1.8;max-width:470px}
-.btn{display:inline-block;margin-top:20px;padding:14px 24px;background:var(--red);border-radius:5px;font-weight:bold}
-.btn:hover{background:var(--bright)}
-section{max-width:1150px;margin:auto;padding:65px 22px}
-.section-title{font-size:27px;margin:0 0 8px}
-.section-sub{color:var(--muted);font-size:13px;margin-bottom:25px}
-.search{width:100%;padding:16px;background:#17171e;border:1px solid #33333d;color:white;border-radius:7px;font-size:15px;outline:none;margin:12px 0 22px}
-.search:focus{border-color:var(--bright)}
-.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:25px}
-.filter{background:#191920;color:#ccc;border:1px solid #33333d;padding:10px 16px;border-radius:30px;cursor:pointer}
-.filter.active,.filter:hover{background:var(--red);color:white;border-color:var(--red)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--panel);border:1px solid #292932;border-radius:10px;overflow:hidden;transition:.3s}
-.card:hover{transform:translateY(-6px);border-color:var(--bright)}
-.poster{height:175px;display:flex;align-items:center;justify-content:center;font-size:65px;background:linear-gradient(135deg,#27000d,#69001d,#111)}
-.card:nth-child(3n+2) .poster{background:linear-gradient(135deg,#101027,#40122f,#17111e)}
-.card:nth-child(3n) .poster{background:linear-gradient(135deg,#101c2b,#3a1521,#111)}
-.card-body{padding:17px}
-.tag{font-size:10px;letter-spacing:2px;color:var(--bright);font-weight:bold}
-.card h3{margin:10px 0 7px}
-.card p{color:var(--muted);font-size:13px;line-height:1.6}
-.card-link{display:inline-block;margin-top:8px;color:var(--bright);font-size:12px;font-weight:bold}
-.feature{background:linear-gradient(120deg,#300011,#171019 65%,#101015);border:1px solid #572032;border-radius:12px;padding:35px;margin-top:20px}
-.feature h2{font-size:30px}
-.feature p{color:#c6bfc4;line-height:1.7}
-.wallpapers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.wallpapers img{width:100%;height:180px;object-fit:cover;border-radius:8px;border:1px solid #333}
-.event-note{padding:25px;background:#15151c;border:1px solid #34343e;border-radius:9px;color:#c6c6ce;line-height:1.8}
-footer{text-align:center;padding:40px 20px;border-top:1px solid #292932;color:#888;font-size:12px}
-footer strong{color:var(--bright)}
-.hidden{display:none}
-@media(max-width:700px){
-nav{gap:12px}nav a{font-size:11px}
-.grid{grid-template-columns:repeat(2,1fr)}
-.hero{min-height:470px;padding:65px 23px}
-.poster{height:140px}
-.wallpapers{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:420px){
-nav{gap:9px}nav a{font-size:10px}
-.grid{gap:10px}
-.card-body{padding:12px}
-}
+:root{--bg:#09090c;--panel:#15151c;--red:#a90025;--hot:#ff3155;--text:#f5f3f5;--muted:#a5a5b0;--line:#30303a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:20;background:#09090cf2;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1150px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-size:23px;font-weight:900;letter-spacing:2px;white-space:nowrap}.brand span{color:var(--hot)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{font-size:13px;color:#d0cfd5}nav a:hover,.text-link:hover{color:var(--hot)}
+.hero{min-height:490px;padding:70px 8%;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,#09090c 5%,#09090cdd 55%,#09090c55),url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1600') center/cover}
+.hero:after{content:"";position:absolute;width:380px;height:380px;background:#a9002540;filter:blur(100px);right:5%;top:10%}.hero-content{position:relative;z-index:1;max-width:650px}.eyebrow,.tag{color:var(--hot);font-size:11px;font-weight:bold;letter-spacing:3px}
+h1{font-size:clamp(48px,9vw,88px);line-height:.95;margin:20px 0}h1 span{color:var(--hot)}.hero p{color:#d0cfd5;line-height:1.8;max-width:470px}
+.btn{display:inline-block;margin-top:17px;padding:13px 21px;background:var(--red);border-radius:5px;font-weight:bold}.btn:hover{background:var(--hot)}
+section{max-width:1150px;margin:auto;padding:58px 22px}.section-title{font-size:27px;margin:0 0 8px}.section-sub{color:var(--muted);font-size:13px;margin:0 0 23px;line-height:1.6}
+.search{width:100%;padding:15px;background:#17171e;border:1px solid #383842;color:white;border-radius:7px;font-size:15px;outline:none;margin:10px 0 18px}.search:focus{border-color:var(--hot)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 24px}.filter{background:#191920;color:#ccc;border:1px solid #383842;padding:9px 15px;border-radius:30px;cursor:pointer}.filter.active,.filter:hover{background:var(--red);color:white;border-color:var(--red)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:var(--panel);border:1px solid #292932;border-radius:10px;overflow:hidden;transition:.2s}.card:hover{transform:translateY(-4px);border-color:var(--hot)}
+.poster{height:155px;display:flex;align-items:center;justify-content:center;font-size:58px;background:linear-gradient(135deg,#27000d,#69001d,#111)}.card-body{padding:16px}.card h3{margin:9px 0 7px}.card p{color:var(--muted);font-size:13px;line-height:1.6}.card-link{display:inline-block;margin-top:7px;color:var(--hot);font-size:12px;font-weight:bold}
+.wall-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.wall-card{background:var(--panel);border:1px solid var(--line);border-radius:9px;overflow:hidden}.wall-card img{display:block;width:100%;height:190px;object-fit:cover}.wall-info{padding:12px;display:flex;justify-content:space-between;align-items:center;gap:8px}.wall-info span{font-size:12px;color:#ddd}.wall-info a{font-size:11px;color:var(--hot);font-weight:bold}
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.news-card{padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:9px}.news-card h3{font-size:16px;line-height:1.45;margin:8px 0}.news-card p{font-size:12px;color:var(--muted);line-height:1.5}.news-meta{font-size:10px;color:var(--hot);letter-spacing:1px}.news-card a{color:var(--hot);font-size:12px;font-weight:bold}.status{color:var(--muted);font-size:13px;padding:12px 0}.feature{background:linear-gradient(120deg,#300011,#171019 65%,#101015);border:1px solid #572032;border-radius:12px;padding:30px}.feature p{color:#ccc;line-height:1.7}.empty{display:none;color:var(--muted);font-size:13px}
+footer{text-align:center;padding:38px 20px;border-top:1px solid var(--line);color:#888;font-size:12px}footer strong{color:var(--hot)}
+@media(max-width:700px){nav{gap:10px}nav a{font-size:11px}.grid{grid-template-columns:repeat(2,1fr)}.wall-grid{grid-template-columns:repeat(2,1fr)}.hero{min-height:440px;padding:60px 23px}.wall-card img{height:155px}}
+@media(max-width:430px){.nav{padding:13px}.brand{font-size:19px}nav{gap:8px}nav a{font-size:10px}.grid{gap:10px}.card-body{padding:12px}.news-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
-<header>
-<div class="nav">
+<header><div class="nav">
 <a class="brand" href="#">N.A <span>VERSE</span></a>
-<nav>
-<a href="#explore">Explore</a>
-<a href="#anime">Anime</a>
-<a href="#marvel">Marvel</a>
-<a href="#events">Ethiopia</a>
-</nav>
-</div>
-</header>
-
+<nav><a href="#explore">Explore</a><a href="#wallpapers">Wallpapers</a><a href="#news">News</a><a href="#anime">Anime</a><a href="#ethiopia">Ethiopia</a></nav>
+</div></header>
 <main>
-<div class="hero">
-<div class="hero-content">
+<div class="hero"><div class="hero-content">
 <div class="eyebrow">WELCOME TO YOUR UNIVERSE</div>
 <h1>ENTER YOUR<br><span>VERSE.</span></h1>
-<p>One universe. Endless stories. Explore anime, superheroes, movies, wallpapers and entertainment — all in one place.</p>
+<p>Anime, superheroes, movies, wallpapers and the latest stories — discover your next obsession.</p>
 <a href="#explore" class="btn">EXPLORE NOW ↗</a>
-</div>
-</div>
+</div></div>
 
 <section id="explore">
-<h2 class="section-title">Explore the universe.</h2>
-<p class="section-sub">Find something worth watching.</p>
-
-<input class="search" id="search" placeholder="Search anime, heroes, movies..." oninput="filterCards()">
-
+<h2 class="section-title">Explore the universe.</h2><p class="section-sub">Search the collections on this website.</p>
+<input class="search" id="siteSearch" placeholder="Search anime, Marvel, wallpapers or news..." oninput="searchSite()">
 <div class="filters">
-<button class="filter active" onclick="setFilter('all',this)">All</button>
-<button class="filter" onclick="setFilter('anime',this)">Anime</button>
-<button class="filter" onclick="setFilter('marvel',this)">Marvel</button>
-<button class="filter" onclick="setFilter('movies',this)">Movies</button>
+<button class="filter active" onclick="filterCards('all',this)">All</button>
+<button class="filter" onclick="filterCards('anime',this)">Anime</button>
+<button class="filter" onclick="filterCards('marvel',this)">Marvel</button>
+<button class="filter" onclick="filterCards('movies',this)">Movies</button>
 </div>
-
-<div class="grid" id="cards">
-<article class="card" data-category="anime">
-<div class="poster">🐉</div>
-<div class="card-body"><span class="tag">ANIME</span><h3>Dragon Ball</h3><p>Power, adventure and legendary battles.</p><a class="card-link" target="_blank" href="https://www.youtube.com/results?search_query=Dragon+Ball+official+trailers">EXPLORE ↗</a></div>
-</article>
-<article class="card" data-category="anime">
-<div class="poster">⚔️</div>
-<div class="card-body"><span class="tag">ANIME</span><h3>Demon Slayer</h3><p>A world of demons, courage and adventure.</p><a class="card-link" target="_blank" href="https://www.youtube.com/results?search_query=Demon+Slayer+official+trailer">EXPLORE ↗</a></div>
-</article>
-<article class="card" data-category="anime">
-<div class="poster">🍥</div>
-<div class="card-body"><span class="tag">ANIME</span><h3>Naruto</h3><p>Never give up on your dream.</p><a class="card-link" target="_blank" href="https://www.youtube.com/results?search_query=Naruto+official+trailer">EXPLORE ↗</a></div>
-</article>
-<article class="card" data-category="marvel">
-<div class="poster">⚡</div>
-<div class="card-body"><span class="tag">MARVEL</span><h3>Thor</h3><p>Explore the world of the God of Thunder.</p><a class="card-link" target="_blank" href="https://www.youtube.com/results?search_query=Marvel+Thor+trailers">EXPLORE ↗</a></div>
-</article>
-<article class="card" data-category="marvel">
-<div class="poster">🛡️</div>
-<div class="card-body"><span class="tag">MARVEL</span><h3>Avengers</h3><p>Earth's mightiest heroes.</p><a class="card-link" target="_blank" href="https://www.youtube.com/results?search_query=Marvel+Avengers+trailers">EXPLORE ↗</a></div>
-</article>
-<article class="card" data-category="marvel">
-<div class="poster">🕷️</div>
-<div class="card-body"><span class="tag">MARVEL</span><h3>Spider-Man</h3><p>With great power comes great responsibility.</p><a class="card-link" target="_blank" href="https://www.youtube.com/results?search_query=Spider+Man+official+trailers">EXPLORE ↗</a></div>
-</article>
-<article class="card" data-category="movies">
-<div class="poster">🎬</div>
-<div class="card-body"><span class="tag">MOVIES</span><h3>Action Zone</h3><p>Discover action-packed cinema.</p><a class="card-link" target="_blank" href="https://www.youtube.com/results?search_query=best+action+movie+trailers">EXPLORE ↗</a></div>
-</article>
-<article class="card" data-category="movies">
-<div class="poster">🌌</div>
-<div class="card-body"><span class="tag">MOVIES</span><h3>Sci-Fi World</h3><p>Discover stories beyond imagination.</p><a class="card-link" target="_blank" href="https://www.youtube.com/results?search_query=best+science+fiction+movie+trailers">EXPLORE ↗</a></div>
-</article>
-<article class="card" data-category="movies">
-<div class="poster">🎭</div>
-<div class="card-body"><span class="tag">MOVIES</span><h3>Drama & More</h3><p>Stories that stay with you.</p><a class="card-link" target="_blank" href="https://www.youtube.com/results?search_query=best+drama+movie+trailers">EXPLORE ↗</a></div>
-</article>
-</div>
-<p id="empty" class="section-sub hidden">No results found. Try another search.</p>
-</section>
-
-<section id="anime">
-<h2 class="section-title">The Anime Universe.</h2>
-<p class="section-sub">Your next adventure starts here.</p>
-<div class="feature">
-<span class="tag">ANIME CULTURE</span>
-<h2>Beyond imagination.</h2>
-<p>From legendary transformations to unforgettable characters, explore the worlds that make anime special.</p>
-<a class="btn" href="https://myanimelist.net/" target="_blank">DISCOVER ANIME ↗</a>
-</div>
-</section>
-
-<section id="marvel">
-<h2 class="section-title">The Marvel Universe.</h2>
-<p class="section-sub">Heroes. Legends. Infinite possibilities.</p>
-<div class="feature">
-<span class="tag">MARVEL WORLD</span>
-<h2>Whatever it takes.</h2>
-<p>Discover heroes, characters, movies and stories from across the Marvel universe.</p>
-<a class="btn" href="https://www.marvel.com/" target="_blank">ENTER MARVEL ↗</a>
-</div>
+<div class="grid" id="mainCards">
+<article class="card searchable" data-category="anime"><div class="poster">🐉</div><div class="card-body"><span class="tag">ANIME</span><h3>Dragon Ball</h3><p>Power, adventure and legendary battles.</p><a class="card-link" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Dragon+Ball+official+trailers">WATCH TRAILERS ↗</a></div></article>
+<article class="card searchable" data-category="anime"><div class="poster">⚔️</div><div class="card-body"><span class="tag">ANIME</span><h3>Demon Slayer</h3><p>A world of demons, courage and adventure.</p><a class="card-link" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Demon+Slayer+official+trailer">WATCH TRAILERS ↗</a></div></article>
+<article class="card searchable" data-category="anime"><div class="poster">🍥</div><div class="card-body"><span class="tag">ANIME</span><h3>Naruto</h3><p>Never give up on your dream.</p><a class="card-link" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Naruto+official+trailer">WATCH TRAILERS ↗</a></div></article>
+<article class="card searchable" data-category="marvel"><div class="poster">⚡</div><div class="card-body"><span class="tag">MARVEL</span><h3>Thor</h3><p>Explore the God of Thunder.</p><a class="card-link" target="_blank" rel="noopener" href="https://www.marvel.com/characters/thor-thor-odinson">MEET THOR ↗</a></div></article>
+<article class="card searchable" data-category="marvel"><div class="poster">🛡️</div><div class="card-body"><span class="tag">MARVEL</span><h3>Avengers</h3><p>Earth's mightiest heroes.</p><a class="card-link" target="_blank" rel="noopener" href="https://www.marvel.com/teams-and-groups/avengers">MEET THE TEAM ↗</a></div></article>
+<article class="card searchable" data-category="marvel"><div class="poster">🕷️</div><div class="card-body"><span class="tag">MARVEL</span><h3>Spider-Man</h3><p>A hero with a big responsibility.</p><a class="card-link" target="_blank" rel="noopener" href="https://www.marvel.com/characters/spider-man-peter-parker">MEET SPIDER-MAN ↗</a></div></article>
+</div><p class="empty" id="noResults">No matching collection found.</p>
 </section>
 
 <section id="wallpapers">
-<h2 class="section-title">Visual Universe.</h2>
-<p class="section-sub">Explore beautiful wallpapers and backgrounds.</p>
-<div class="wallpapers">
-<img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=500" alt="Night sky">
-<img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=500" alt="Space">
-<img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=500" alt="Galaxy">
+<h2 class="section-title">Wallpaper vault.</h2><p class="section-sub">Real images displayed here. Open an image, then long-press it on your phone to save it.</p>
+<div class="wall-grid">
+<div class="wall-card searchable"><img loading="lazy" src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900" alt="Starry night sky"><div class="wall-info"><span>Starry night</span><a target="_blank" rel="noopener" href="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1800">OPEN / SAVE ↗</a></div></div>
+<div class="wall-card searchable"><img loading="lazy" src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=900" alt="Galaxy"><div class="wall-info"><span>Galaxy</span><a target="_blank" rel="noopener" href="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?w=1800">OPEN / SAVE ↗</a></div></div>
+<div class="wall-card searchable"><img loading="lazy" src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=900" alt="Colorful nebula"><div class="wall-info"><span>Nebula</span><a target="_blank" rel="noopener" href="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1800">OPEN / SAVE ↗</a></div></div>
+<div class="wall-card searchable"><img loading="lazy" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Mountain landscape"><div class="wall-info"><span>Mountain world</span><a target="_blank" rel="noopener" href="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800">OPEN / SAVE ↗</a></div></div>
+<div class="wall-card searchable"><img loading="lazy" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Lake and mountains"><div class="wall-info"><span>Quiet lake</span><a target="_blank" rel="noopener" href="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1800">OPEN / SAVE ↗</a></div></div>
+<div class="wall-card searchable"><img loading="lazy" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=900" alt="Ocean waves"><div class="wall-info"><span>Ocean blue</span><a target="_blank" rel="noopener" href="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1800">OPEN / SAVE ↗</a></div></div>
 </div>
 </section>
 
-<section id="events">
-<h2 class="section-title">Ethiopia Events 🇪🇹</h2>
-<p class="section-sub">What's happening in our world?</p>
-<div class="event-note">
-<h3>ADDIS ABABA & BEYOND</h3>
-<p>Music, entertainment, festivals, exhibitions and local events.</p>
-<p>Event listings are coming soon. Check back for updates!</p>
-<a class="card-link" href="https://www.google.com/search?q=events+in+Addis+Ababa" target="_blank">FIND ETHIOPIAN EVENTS ↗</a>
+<section id="news">
+<h2 class="section-title">The news feed.</h2><p class="section-sub">Headlines load from public news feeds. Open a story to read it from its publisher.</p>
+<div class="filters">
+<button class="filter active" onclick="loadNews('all',this)">All news</button>
+<button class="filter" onclick="loadNews('Ethiopia',this)">Ethiopia</button>
+<button class="filter" onclick="loadNews('anime',this)">Anime</button>
+<button class="filter" onclick="loadNews('Marvel',this)">Marvel</button>
 </div>
+<div class="status" id="newsStatus">Loading latest headlines…</div>
+<div class="news-grid" id="newsGrid"></div>
 </section>
 
+<section id="anime"><h2 class="section-title">Anime universe.</h2><div class="feature"><span class="tag">ANIME CULTURE</span><h2>Beyond imagination.</h2><p>Explore anime guides, trailers and stories from the wider anime community.</p><a class="btn" href="https://myanimelist.net/" target="_blank" rel="noopener">ANIME DATABASE ↗</a></div></section>
+<section id="ethiopia"><h2 class="section-title">Ethiopia 🇪🇹</h2><p class="section-sub">Local stories, culture and entertainment.</p><div class="feature"><h2>Addis and beyond.</h2><p>Find Ethiopian headlines in the news feed above, including culture and entertainment stories when available.</p><a class="btn" href="https://addisfortune.news/" target="_blank" rel="noopener">ADDIS FORTUNE ↗</a></div></section>
 </main>
-
-<footer>
-<strong>N.A VERSE</strong><br><br>
-ENTER YOUR UNIVERSE. EXPLORE WITHOUT LIMITS.<br><br>
-Made with passion. 🇪🇹<br><br>
-© 2026 N.A VERSE
-</footer>
+<footer><strong>N.A VERSE</strong><br><br>ENTER YOUR UNIVERSE. EXPLORE WITHOUT LIMITS.<br><br>Made with passion. 🇪🇹<br><br>© 2026 N.A VERSE</footer>
 
 <script>
-let currentFilter='all';
-
-function setFilter(category,button){
-currentFilter=category;
-document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
-button.classList.add('active');
-filterCards();
+let activeCategory='all';
+function filterCards(category,button){
+ activeCategory=category;
+ document.querySelectorAll('#explore .filter').forEach(b=>b.classList.remove('active'));
+ button.classList.add('active');searchSite();
 }
-
-function filterCards(){
-const query=document.getElementById('search').value.toLowerCase();
-let count=0;
-document.querySelectorAll('.card').forEach(card=>{
-const matchesCategory=currentFilter==='all'||card.dataset.category===currentFilter;
-const matchesText=card.innerText.toLowerCase().includes(query);
-const show=matchesCategory&&matchesText;
-card.classList.toggle('hidden',!show);
-if(show)count++;
-});
-document.getElementById('empty').classList.toggle('hidden',count!==0);
+function searchSite(){
+ const q=document.getElementById('siteSearch').value.toLowerCase();let shown=0;
+ document.querySelectorAll('#mainCards .card').forEach(card=>{
+  const ok=(activeCategory==='all'||card.dataset.category===activeCategory)&&card.innerText.toLowerCase().includes(q);
+  card.style.display=ok?'':'none';if(ok)shown++;
+ });
+ document.querySelectorAll('.wall-card').forEach(card=>{
+  card.style.display=card.innerText.toLowerCase().includes(q)?'':'none';
+ });
+ document.querySelectorAll('.news-card').forEach(card=>{
+  card.style.display=card.innerText.toLowerCase().includes(q)?'':'none';
+ });
+ document.getElementById('noResults').style.display=shown?'none':'block';
 }
+const newsGrid=document.getElementById('newsGrid');
+const newsStatus=document.getElementById('newsStatus');
+const feeds={
+ all:'https://news.google.com/rss/search?q=anime+OR+Marvel+OR+Ethiopia+entertainment&hl=en&gl=US&ceid=US:en',
+ Ethiopia:'https://news.google.com/rss/search?q=Ethiopia+culture+OR+entertainment&hl=en&gl=ET&ceid=ET:en',
+ anime:'https://news.google.com/rss/search?q=anime+news&hl=en&gl=US&ceid=US:en',
+ Marvel:'https://news.google.com/rss/search?q=Marvel+Studios+news&hl=en&gl=US&ceid=US:en'
+};
+async function loadNews(topic,button){
+ if(button){document.querySelectorAll('#news .filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');}
+ newsGrid.innerHTML='';newsStatus.textContent='Loading headlines…';
+ try{
+  const api='https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(feeds[topic]);
+  const response=await fetch(api);if(!response.ok)throw new Error('Feed unavailable');
+  const data=await response.json();if(data.status!=='ok'||!data.items?.length)throw new Error('No stories returned');
+  data.items.slice(0,12).forEach(item=>{
+   const card=document.createElement('article');card.className='news-card searchable';
+   const title=document.createElement('h3');title.textContent=item.title||'Untitled story';
+   const meta=document.createElement('div');meta.className='news-meta';meta.textContent=(item.author||data.feed?.title||'NEWS SOURCE').slice(0,65);
+   const desc=document.createElement('p');desc.textContent=(item.description||'Open the publisher to read this story.').replace(/<[^>]*>/g,' ').slice(0,150)+'…';
+   const link=document.createElement('a');link.href=item.link;link.target='_blank';link.rel='noopener';link.textContent='READ STORY ↗';
+   card.append(meta,title,desc,link);newsGrid.appendChild(card);
+  });
+  newsStatus.textContent='Showing '+Math.min(data.items.length,12)+' recent headlines. Stories belong to their original publishers.';
+  searchSite();
+ }catch(e){
+  newsStatus.textContent='The live feed could not load right now. Try again, or visit these news sources directly.';
+  const fallback=[['Ethiopian News Agency','https://www.ena.et/'],['Addis Standard','https://addisstandard.com/'],['Anime News Network','https://www.animenewsnetwork.com/'],['Marvel News','https://www.marvel.com/articles']];
+  fallback.forEach(([name,url])=>{const card=document.createElement('article');card.className='news-card';const h=document.createElement('h3');h.textContent=name;const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent='VISIT SOURCE ↗';card.append(h,a);newsGrid.appendChild(card);});
+ }
+}
+loadNews('all');
 </script>
 </body>
-</html>
+  </html>
